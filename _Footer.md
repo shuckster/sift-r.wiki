@@ -1,0 +1,1 @@
+[`sift-r` 📥 ](https://github.com/shuckster/sift-r) | [on npm](https://www.npmjs.com/package/sift-r) | [docs home](https://github.com/shuckster/sift-r/wiki) | [top of page](#)
