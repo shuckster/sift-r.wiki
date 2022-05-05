@@ -6,14 +6,14 @@ import { sift } from 'sift-r'
 
 ## Call signatures
 
-### Working with plain-objects (pojos)
+### [Working with plain-objects](https://github.com/shuckster/sift-r/wiki/Working-with-plain-objects) ([pojos](https://google.com/search?q=javascript+pojo))
 
 1. sift({ key: [[pattern, value]](https://github.com/shuckster/sift-r/wiki/Working-with-plain-objects#sift-key-pattern-value-key-pattern-value--), key: [pattern, value], ... })
 2. sift({ key: value }, [{ key: pattern }](https://github.com/shuckster/sift-r/wiki/Working-with-plain-objects#sift-key-value---key-pattern-))
 3. sift({ key: value }, [pattern](https://github.com/shuckster/sift-r/wiki/Working-with-plain-objects#sift-key-value--pattern))
 4. sift({ key: value }, [[pattern, pattern, ...]](https://github.com/shuckster/sift-r/wiki/Working-with-plain-objects#sift-key-value--pattern-pattern-))
 
-### Working with arrays
+### [Working with arrays](https://github.com/shuckster/sift-r/wiki/Working-with-arrays)
 
 5. sift([[[pattern, value]](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftpattern-value-pattern-value-), [pattern, value], ...])
 6. sift([value, value], [[pattern, pattern]](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-pattern-pattern))
