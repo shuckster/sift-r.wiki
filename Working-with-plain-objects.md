@@ -1,0 +1,65 @@
+# `sift-r` 📥 docs
+
+```js
+import { sift } from 'sift-r'
+```
+
+## Working with plain-objects
+
+### sift({ key: [pattern, value], key: [pattern, value], ... })
+
+```js
+// 1:
+//
+const [strValues, theRest] = sift({
+  title: [isString, 'header'],
+  slug: [isString, 1],
+  markdown: [isString, '# header'],
+  footer: [isString, undefined]
+})
+```
+
+### sift({ key: value }, { key: pattern })
+
+```js
+// 2:
+//
+const [strValues, theRest] = sift(
+  {
+    title: 'header',
+    slug: 1,
+    markdown: '# header',
+    footer: undefined
+  },
+  {
+    title: isString,
+    slug: isString,
+    markdown: isString,
+    footer: isString
+  }
+)
+
+// 3:
+//
+const [strValues, theRest] = sift(
+  {
+    title: 'header',
+    slug: 1,
+    markdown: '# header',
+    footer: undefined
+  },
+  isString
+)
+
+// 4:
+//
+const [strValues, numValues, neither] = sift(
+  {
+    title: 'header',
+    slug: 1,
+    markdown: '# header',
+    footer: undefined
+  },
+  [isString, isNumber]
+)
+```
