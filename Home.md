@@ -4,9 +4,14 @@
 import { sift } from 'sift-r'
 ```
 
+Scroll down for:
+
+- [Call signatures](#call-signatures)
+- [Installation / Imports](#installation--imports)
+
 ## Call signatures
 
-`pattern` means either a `predicate` function, or something that the [match-iz](https://github.com/shuckster/match-iz#documentation) `when()` method supports, because `sift` uses `match-iz` internally.
+`pattern` means either a `predicate` function, or something that the [match-iz](https://github.com/shuckster/match-iz/wiki) `when()` method supports, because `sift` uses `match-iz` internally.
 
 - When working with [pojos](https://google.com/search?q=javascript+pojo), the pattern is applied to each key/value pair.
 
@@ -27,3 +32,29 @@ import { sift } from 'sift-r'
 8. sift([value, value], [...patterns](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-value-patterns))
 
 You can find more examples in the [test suite](tests/run.mjs).
+
+
+## Installation / Imports
+
+```
+$ pnpm i sift-r
+```
+
+Supports `import`/`require` for ESM/CJS:
+
+```js
+// ESM
+import { sift } from 'sift-r'
+
+// CJS
+const { sift } = require('sift-r')
+```
+
+Browser/UMD version here:
+
+```html
+<script src="https://unpkg.com/sift-r/dist/browser/sift-r.browser.js"></script>
+<script>
+  const { sift } = siftr
+</script>
+```
