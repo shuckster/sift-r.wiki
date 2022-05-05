@@ -6,6 +6,12 @@ import { sift } from 'sift-r'
 
 ## Call signatures
 
+`pattern` means either a `predicate` function, or something that the [match-iz](https://github.com/shuckster/match-iz#documentation) `when()` method supports, because `sift` uses `match-iz` internally.
+
+- When working with [pojos](https://google.com/search?q=javascript+pojo), the pattern is applied to each key/value pair.
+
+- When working with arrays, the pattern is applied to each item in the array.
+
 ### [Working with plain-objects](https://github.com/shuckster/sift-r/wiki/Working-with-plain-objects) ([pojos](https://google.com/search?q=javascript+pojo))
 
 1. sift({ key: [[pattern, value]](https://github.com/shuckster/sift-r/wiki/Working-with-plain-objects#sift-key-pattern-value-key-pattern-value--), key: [pattern, value], ... })
@@ -19,11 +25,5 @@ import { sift } from 'sift-r'
 6. sift([value, value], [[pattern, pattern]](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-pattern-pattern))
 7. sift([value, value], [pattern](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-value-pattern))
 8. sift([value, value], [...patterns](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-value-patterns))
-
-`pattern` means either a `predicate` function, or something that the [match-iz](https://github.com/shuckster/match-iz#documentation) `when()` method supports, because `sift` uses `match-iz` internally.
-
-- When working with [pojos](https://google.com/search?q=javascript+pojo), the pattern is applied to each key/value pair.
-
-- When working with arrays, the pattern is applied to each item in the array.
 
 You can find more examples in the [test suite](tests/run.mjs).
