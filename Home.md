@@ -1,0 +1,21 @@
+# `sift-r` 📥 docs
+
+```js
+import { sift } from 'sift-r'
+```
+
+## Call signatures
+
+### Working with plain-objects (pojos)
+
+1. sift({ key: [pattern, value], key: [pattern, value], ... })
+2. sift({ key: value }, { key: pattern })
+3. sift({ key: value }, pattern)
+4. sift({ key: value }, [pattern, pattern, ...])
+
+### Working with arrays
+
+5. sift([[pattern, value], [pattern, value], ...])
+6. sift([value, value], [pattern, pattern])
+7. sift([value, value], value-pattern)
+8. sift([value, value], ...value-patterns)
