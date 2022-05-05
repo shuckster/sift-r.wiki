@@ -19,3 +19,11 @@ import { sift } from 'sift-r'
 6. sift([value, value], [pattern, pattern])
 7. sift([value, value], value-pattern)
 8. sift([value, value], ...value-patterns)
+
+`pattern` means either a `predicate` function, or something that the [match-iz](https://github.com/shuckster/match-iz#documentation) `when()` method supports, because `sift` uses `match-iz` internally.
+
+- When working with [pojos](https://google.com/search?q=javascript+pojo), the pattern is applied to each key/value pair.
+
+- When working with arrays, the pattern is applied to each item in the array.
+
+You can find more examples in the [test suite](tests/run.mjs).
