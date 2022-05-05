@@ -38,7 +38,11 @@ const [strValues, theRest] = sift(
     footer: isString
   }
 )
+```
 
+### sift({ key: value }, pattern)
+
+```js
 // 3:
 //
 const [strValues, theRest] = sift(
@@ -50,7 +54,11 @@ const [strValues, theRest] = sift(
   },
   isString
 )
+```
 
+### sift({ key: value }, [pattern, pattern, ...])
+
+```js
 // 4:
 //
 const [strValues, numValues, neither] = sift(
