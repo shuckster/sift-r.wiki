@@ -1,7 +1,7 @@
 # `sift-r` 📥 docs
 
 ```js
-import { sift } from 'sift-r'
+import { sift, byPattern } from 'sift-r'
 ```
 
 ## Working with arrays
