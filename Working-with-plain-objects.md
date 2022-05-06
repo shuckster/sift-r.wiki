@@ -6,7 +6,9 @@ import { sift } from 'sift-r'
 
 ## Working with plain-objects
 
-### sift({ key: [pattern, value], key: [pattern, value], ... })
+### `sift()`
+
+#### sift({ key: [pattern, value], key: [pattern, value], ... })
 
 ```js
 // 1:
@@ -19,7 +21,7 @@ const [strValues, theRest] = sift({
 })
 ```
 
-### sift({ key: value }, { key: pattern })
+#### sift({ key: value }, { key: pattern })
 
 ```js
 // 2:
@@ -40,7 +42,7 @@ const [strValues, theRest] = sift(
 )
 ```
 
-### sift({ key: value }, pattern)
+#### sift({ key: value }, pattern)
 
 ```js
 // 3:
@@ -56,7 +58,7 @@ const [strValues, theRest] = sift(
 )
 ```
 
-### sift({ key: value }, [pattern, pattern, ...])
+#### sift({ key: value }, [pattern, pattern, ...])
 
 ```js
 // 4:
