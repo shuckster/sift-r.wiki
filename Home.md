@@ -1,15 +1,15 @@
 # `sift-r` 📥 docs
 
 ```js
-import { sift } from 'sift-r'
+import { sift, byPattern } from 'sift-r'
 ```
 
 Scroll down for:
 
-- [Call signatures](#call-signatures)
+- [sift() call signatures](#sift-call-signatures)
 - [Installation / Imports](#installation--imports)
 
-## Call signatures
+## sift() call signatures
 
 `pattern` means either a `predicate` function, or something that the [match-iz](https://github.com/shuckster/match-iz/wiki) `when()` method supports, because `sift` uses `match-iz` internally.
 
@@ -44,10 +44,10 @@ Supports `import`/`require` for ESM/CJS:
 
 ```js
 // ESM
-import { sift } from 'sift-r'
+import { sift, byPattern } from 'sift-r'
 
 // CJS
-const { sift } = require('sift-r')
+const { sift, byPattern } = require('sift-r')
 ```
 
 Browser/UMD version here:
@@ -55,6 +55,6 @@ Browser/UMD version here:
 ```html
 <script src="https://unpkg.com/sift-r/dist/browser/sift-r.browser.js"></script>
 <script>
-  const { sift } = siftr
+  const { sift, byPattern } = siftr
 </script>
 ```
