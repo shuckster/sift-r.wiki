@@ -30,7 +30,7 @@ import { sift, byPattern } from 'sift-r'
 7. sift([value, value], [pattern](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-value-pattern))
 8. sift([value, value], [...patterns](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-value-patterns))
 
-You can find more examples in the [test suite](tests/run.mjs).
+You can find more examples in the [test suite](https://github.com/shuckster/sift-r/tree/master/tests).
 
 
 ## Installation / Imports
