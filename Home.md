@@ -4,8 +4,9 @@
 import { sift, byPattern } from 'sift-r'
 ```
 
-Scroll down for:
+Documentation:
 
+- [byPattern()](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#bypattern)
 - [sift() call signatures](#sift-call-signatures)
 - [Installation / Imports](#installation--imports)
 
