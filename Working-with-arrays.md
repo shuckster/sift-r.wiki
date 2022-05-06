@@ -6,7 +6,37 @@ import { sift } from 'sift-r'
 
 ## Working with arrays
 
-### sift([[pattern, value], [pattern, value], ...])
+### `byPattern()`
+
+```js
+import { byPattern } from 'sift-r'
+
+const filtered = [
+  { user: 'barney', age: 36, active: false },
+  { user: 'fred', age: 40, active: true },
+  { user: 'pebbles', age: 1, active: false }
+].filter(byPattern({ age: 36 }))
+
+// filtered ===
+//   [
+//     { user: 'barney', age: 36, active: false }
+//   ]
+
+import { pluck, isNumber } from 'match-iz'
+
+const mapped = [
+  { user: 'barney', age: 36, active: false },
+  { user: 'fred', age: 40, active: true },
+  { user: 'pebbles', age: 1, active: false },
+  { user: '', age: 'not-a-number', active: true }
+].map(byPattern({ age: pluck(isNumber) }))
+
+// mapped === [36, 40, 1, undefined]
+```
+
+### `sift()`
+
+#### sift([[pattern, value], [pattern, value], ...])
 
 ```js
 // 5:
