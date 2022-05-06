@@ -48,7 +48,7 @@ const [strValues, theRest] = sift([
 ])
 ```
 
-### sift([value, value], [pattern, pattern])
+#### sift([value, value], [pattern, pattern])
 
 ```js
 // 6:
@@ -59,7 +59,7 @@ const [strValues, theRest] = sift(
 )
 ```
 
-### sift([value, value], value-pattern)
+#### sift([value, value], value-pattern)
 
 ```js
 // 7:
@@ -70,7 +70,7 @@ const [strValues, theRest] = sift(
 )
 ```
 
-### sift([value, value], ...value-patterns)
+#### sift([value, value], ...value-patterns)
 
 ```js
 // 8:
