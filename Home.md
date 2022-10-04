@@ -34,7 +34,7 @@ import { sift, byPattern } from 'sift-r'
 
 ### [Working with `Map`, `Set`, iterables](https://github.com/shuckster/sift-r/wiki/Working-with-Map,-Set,-iterables)
 
-9. sift([Set | Map | iterable](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-value-patterns), ...patterns)
+9. sift([Set | Map | iterable](https://github.com/shuckster/sift-r/wiki/Working-with-Map,-Set,-iterables#working-with-map-set-iterables), ...patterns)
 
 You can find more examples in the [test suite](https://github.com/shuckster/sift-r/tree/master/tests).
 
