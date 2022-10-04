@@ -16,6 +16,8 @@ import { sift, byPattern } from 'sift-r'
 
 - When working with arrays, the pattern is applied to each item in the array.
 
+- When working with `Map`'s, the pattern is applied to the value only, not the key.
+
 ### [Working with plain-objects](https://github.com/shuckster/sift-r/wiki/Working-with-plain-objects) ([pojos](https://google.com/search?q=javascript+pojo))
 
 1. sift({ key: [[pattern, value]](https://github.com/shuckster/sift-r/wiki/Working-with-plain-objects#sift-key-pattern-value-key-pattern-value--), key: [pattern, value], ... })
