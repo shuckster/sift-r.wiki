@@ -30,6 +30,10 @@ import { sift, byPattern } from 'sift-r'
 7. sift([value, value], [pattern](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-value-pattern))
 8. sift([value, value], [...patterns](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-value-patterns))
 
+### [Working with `Map`, `Set`, iterables](https://github.com/shuckster/sift-r/wiki/Working-with-Map,-Set,-iterables)
+
+9. sift([Set | Map | iterable](https://github.com/shuckster/sift-r/wiki/Working-with-arrays#siftvalue-value-value-patterns), ...patterns)
+
 You can find more examples in the [test suite](https://github.com/shuckster/sift-r/tree/master/tests).
 
 
